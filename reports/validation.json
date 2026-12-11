@@ -2,6 +2,22 @@
   "contract": "churn_customers",
   "rows": 5000,
   "checks": 31,
-  "success": true,
-  "failures": []
+  "success": false,
+  "failures": [
+    {
+      "expectation": "expect_column_values_to_be_between",
+      "column": "tenure_months",
+      "unexpected_count": 10
+    },
+    {
+      "expectation": "expect_column_values_to_be_in_set",
+      "column": "contract",
+      "unexpected_count": 10
+    },
+    {
+      "expectation": "expect_column_values_to_not_be_null",
+      "column": "monthly_charges",
+      "unexpected_count": 10
+    }
+  ]
 }
